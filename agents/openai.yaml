@@ -1,0 +1,4 @@
+schema_version: 1
+display_name: "The Moment"
+short_description: "作者卧猹小李的照片情绪手绘注释。"
+default_prompt: "Use $the-moment to edit every uploaded image itself first. Preserve the original photo, filter, color mood, composition, object positions, crop ratio, faces, and visual character. Add concise white hand-drawn simplified Chinese notes with scene understanding, one gentle emotional line, orientation-aware layout, and rich detail only where it improves readability. Process multiple images separately by default. Add one emotional summary and three follow-up options only after the annotated image is generated. If the host cannot edit the uploaded image, explain the limitation instead of recreating the photo."
